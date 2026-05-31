@@ -1,8 +1,8 @@
 # Core dependencies
-torch==2.7.1
+torch==2.8.0
 torchvision==0.22.1
 torchaudio==2.7.1
-transformers==5.0.0rc0
+transformers==5.0.0rc3
 
 # Audio processing
 av>=14.0.0
